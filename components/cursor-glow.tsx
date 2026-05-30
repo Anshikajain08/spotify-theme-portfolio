@@ -60,7 +60,7 @@ export function CursorGlow() {
           borderRadius: "50%",
           pointerEvents: "none",
           zIndex: 2147483000,
-          opacity: 0.7,
+          opacity: 0.4,
           background: "radial-gradient(circle, rgba(29,185,84,0.45) 0%, transparent 65%)",
           willChange: "transform",
           mixBlendMode: "screen",
