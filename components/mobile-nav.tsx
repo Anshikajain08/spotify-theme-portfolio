@@ -1,10 +1,12 @@
 "use client"
 
-import { Home, User, Award, Mail } from "lucide-react"
+import { Home, User, Award, Mail, Briefcase, FolderGit2 } from "lucide-react"
 
 const navItems = [
   { id: "home", label: "Home", icon: Home },
   { id: "about", label: "About", icon: User },
+  { id: "experience", label: "Experience", icon: Briefcase },
+  { id: "projects", label: "Projects", icon: FolderGit2 },
   { id: "achievements", label: "Awards", icon: Award },
   { id: "contact", label: "Contact", icon: Mail },
 ]

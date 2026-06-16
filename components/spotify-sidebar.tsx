@@ -1,6 +1,6 @@
 "use client"
 
-import { Home, User, Award, Mail, Github, Linkedin, ExternalLink } from "lucide-react"
+import { Home, User, Award, Mail, Github, Linkedin, ExternalLink, Briefcase, FolderGit2 } from "lucide-react"
 import Image from "next/image"
 
 interface SidebarProps {
@@ -11,6 +11,8 @@ interface SidebarProps {
 const navItems = [
   { id: "home", label: "Home", icon: Home },
   { id: "about", label: "About", icon: User },
+  { id: "experience", label: "Experience", icon: Briefcase },
+  { id: "projects", label: "Projects", icon: FolderGit2 },
   { id: "achievements", label: "Achievements", icon: Award },
   { id: "contact", label: "Contact", icon: Mail },
 ]

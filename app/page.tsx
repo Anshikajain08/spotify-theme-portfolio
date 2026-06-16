@@ -8,10 +8,11 @@ import { HeroSection } from "@/components/hero-section"
 import { AboutSection } from "@/components/about-section"
 import { ExperienceSection } from "@/components/ExperienceSection" 
 import { AchievementsSection } from "@/components/achievements-section"
+import { ProjectSection } from "@/components/projects"
 import { ContactSection } from "@/components/contact-section"
 import { NowPlayingBar } from "@/components/now-playing-bar"
 
-const sections = ["home", "about", "experience", "achievements", "contact"]
+const sections = ["home", "about", "experience", "projects", "achievements", "contact"]
 
 export default function Portfolio() {
   const [activeSection, setActiveSection] = useState("home")
@@ -82,6 +83,7 @@ export default function Portfolio() {
         <HeroSection onNavigate={handleNavigate} />
         <AboutSection />
         <ExperienceSection />
+        <ProjectSection />
         <AchievementsSection />
         <ContactSection />
 

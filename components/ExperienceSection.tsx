@@ -1,9 +1,21 @@
 "use client"
 
 import { useEffect, useRef, useState } from "react"
-import { Briefcase, Code2, ExternalLink } from "lucide-react"
+import { BrainCircuit, Briefcase, Code2, ExternalLink } from "lucide-react"
 
 const experiences = [
+   {
+    role: "AI/ML Summer Intern",
+    org: "Indian Institute of Computing and Technology (IICT)",
+    duration: "June 2026 – Aug 2026",
+    type: "Internship",
+    description:
+      "Developing an AI-driven developer productivity platform as part of an advanced AI/ML internship program. Engineered a system to accelerate repository mastery by automating architectural synthesis, surfacing critical entry points, proactively mitigating technical risk, and powering an intelligent query engine for real-time codebase exploration.",
+    skills: ["Python", "Machine Learning", "OpenAI API", "LangChain", "Vector Databases"],
+    color: "from-[#6366f1]/20 to-[#a855f7]/20",
+    icon: BrainCircuit,
+    current: true,
+  },
   {
     role: "Team Head — Web Development",
     org: "ACM Student Chapter, MUJ",
@@ -28,7 +40,7 @@ const experiences = [
     icon: Code2,
     current: false,
   },
-  
+ 
 ]
 
 export function ExperienceSection() {
